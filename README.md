@@ -180,4 +180,3 @@ I am interested in senior software engineering opportunities involving Java, ful
 
 ---
 
-*The featured repositories are independent engineering portfolio projects using synthetic data. They demonstrate technical concepts and architectural patterns without exposing proprietary enterprise code or confidential information.*
