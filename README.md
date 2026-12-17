@@ -18,15 +18,40 @@ My approach emphasizes maintainable architecture, secure application development
 
 ## Engineering Highlights
 
-- Designed and developed enterprise REST APIs and microservices using Java and Spring Boot.
-- Implemented event-driven workflows using Apache Kafka and the transactional outbox pattern.
-- Improved API p95 response time by 25%, from 800 ms to 600 ms, through database indexing and query projection optimization.
-- Developed Angular applications using reactive forms, RxJS, NgRx, and Angular Material.
-- Implemented application security using Spring Security, OAuth 2.0, JWT, and role-based access control.
-- Developed batch processing and data validation workflows for healthcare applications.
-- Worked with containerized applications, AWS infrastructure, and CI/CD pipelines.
-- Collaborated within cross-functional Agile engineering teams.
-- Applied AI-assisted development tools to implementation, debugging, testing, and documentation.
+## Engineering Highlights
+## Engineering Highlights
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/EXPERIENCE-5%2B%20YEARS-0969DA?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/PORTFOLIO-4%20PROJECTS-238636?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/API%20LATENCY-25%25%20REDUCTION-8250DF?style=for-the-badge" />
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>5+</h2>
+<strong>Years of Experience</strong>
+<br>Enterprise Software Engineering
+</td>
+<td align="center" width="33%">
+<h2>4</h2>
+<strong>Portfolio Projects</strong>
+<br>Full Stack & Microservices
+</td>
+<td align="center" width="33%">
+<h2>25%</h2>
+<strong>API Latency Reduction</strong>
+<br>800 ms to 600 ms
+</td>
+</tr>
+</table>
+
+---
 
 ## Technical Expertise
 
