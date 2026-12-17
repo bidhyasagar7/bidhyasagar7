@@ -38,6 +38,94 @@ My approach emphasizes maintainable architecture, secure application development
 
 ---
 
+## Professional Experience
+
+### Thrivent Financial
+**Senior Software Engineer**
+
+November 2025 - Present | Minneapolis, MN
+
+**Project: Advisor Service Request Workspace**
+
+- Design Java 21 microservices using Spring Boot 3.5 and ports-and-adapters architecture.
+- Optimize PostgreSQL queries using composite indexes and JPA projections.
+- Implement Kafka event processing using transactional outbox patterns and Avro Schema Registry.
+- Develop Angular 20 applications using NgRx, RxJS, and typed reactive forms.
+- Implement OAuth2, JWT, and resource-level authorization.
+- Deploy containerized microservices to Amazon EKS using Kubernetes, Helm, and Terraform.
+- Lead feature delivery from technical design through production verification.
+- Perform automated testing, load testing, and production troubleshooting.
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_20-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+### Allstate
+**Software Engineer**
+
+December 2024 - October 2025 | Irving, TX
+
+**Project: Policy Correspondence Delivery Portal**
+
+- Migrated Java 11 services to Java 17 and Spring Boot 3.3.
+- Developed versioned REST APIs using MapStruct and Bean Validation.
+- Built Angular 18 applications with lazy-loaded routes and reusable services.
+- Implemented OAuth2 integrations and AWS API Gateway connectivity.
+- Designed idempotent request processing using MySQL and Hibernate.
+- Configured Kafka retry topics and controlled failure recovery.
+- Developed Python AWS Lambda functions for CSV validation.
+- Supported Amazon ECS deployments, automated testing, and production troubleshooting.
+
+![Java](https://img.shields.io/badge/Java_11%2F17-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_18-DD0031?style=flat-square&logo=angular&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+---
+
+### Cotiviti
+**Java Developer**
+
+January 2021 - June 2024 | Utah, USA
+
+**Projects:**
+- Data Intake Validation Console
+- Review Findings and Response Portal
+
+- Developed Java 11 REST APIs using Spring Boot 2 and layered architecture.
+- Implemented chunk-oriented Spring Batch processing with restart checkpoints.
+- Developed Oracle database integrations and PL/SQL procedures.
+- Managed healthcare validation records using MongoDB.
+- Developed and upgraded Angular 10 and Angular 14 applications.
+- Implemented Spring Security JWT authentication and role-based authorization.
+- Published Kafka completion events for downstream processing.
+- Supported Amazon EC2 deployments, automated testing, and production maintenance.
+
+![Java](https://img.shields.io/badge/Java_8%2F11-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_10%2F14-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+---
+
 ## Technical Expertise
 
 | Category | Technologies |
