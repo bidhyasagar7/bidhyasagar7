@@ -145,72 +145,125 @@ January 2021 - June 2024 | Utah, USA
 
 ## Featured Engineering Projects
 
-Independent portfolio applications demonstrating enterprise software engineering, system design, security, and distributed application development.
+Independent portfolio applications demonstrating enterprise software engineering, distributed systems, security, and full-stack development.
 
-### 01. Enterprise Employee Management System
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[View Repository](https://github.com/bidhyasagar7/enterprise-employee-management)**
+<h3>01. Insurance Policy Correspondence Platform</h3>
 
-`Java 21` `Spring Boot 3` `Angular 20` `MySQL` `Spring Security` `JWT` `Docker`
+<img src="https://img.shields.io/badge/Architecture-Microservices-0969DA?style=flat-square" />
+<img src="https://img.shields.io/badge/Domain-Insurance-8250DF?style=flat-square" />
 
-A full-stack workforce management application designed to demonstrate secure enterprise application development.
+<p>Event-driven platform for policy correspondence creation, approval, and automated document generation.</p>
 
-**Engineering features:**
+<img src="https://skillicons.dev/icons?i=java,spring,angular,kafka,postgres,docker" />
 
-- Employee and department management.
-- RESTful API design and CRUD operations.
-- JWT authentication and role-based authorization.
-- Search, filtering, and pagination.
-- Input validation and database persistence.
-- Angular-based management dashboard.
-- Containerized application setup and automated CI configuration.
+<h4>Engineering Highlights</h4>
 
-### 02. Event-Driven Microservices
+<ul>
+<li>Distributed microservices</li>
+<li>Transactional outbox pattern</li>
+<li>OAuth2, JWT and Keycloak</li>
+<li>Asynchronous PDF generation</li>
+<li>S3-compatible object storage</li>
+<li>Role-based approval workflows</li>
+</ul>
 
-**[View Repository](https://github.com/bidhyasagar7/event-driven-microservices)**
+<a href="https://github.com/bidhyasagar7/policy-correspondence-platform">
+<img src="https://img.shields.io/badge/View_Repository-0969DA?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-`Java 21` `Spring Boot` `Apache Kafka` `PostgreSQL` `Docker` `GitHub Actions`
+</td>
+<td width="50%" valign="top">
 
-A distributed application demonstrating reliable asynchronous communication between independently designed microservices.
+<h3>02. Event-Driven Microservices</h3>
 
-**Engineering features:**
+<img src="https://img.shields.io/badge/Architecture-Event_Driven-0969DA?style=flat-square" />
+<img src="https://img.shields.io/badge/Domain-Distributed_Systems-8250DF?style=flat-square" />
 
-- Request and notification microservices.
-- Database-per-service architecture.
-- Transactional outbox pattern.
-- Asynchronous Kafka event publishing and consumption.
-- Eventual consistency between services.
-- Duplicate event handling.
-- Retry and dead-letter processing.
-- Containerized distributed application environment.
+<p>Distributed application demonstrating reliable asynchronous communication between independent services.</p>
 
-### 03. Healthcare Data Validation Engine
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,docker" />
 
-**[View Repository](https://github.com/bidhyasagar7/healthcare-data-validation-engine)**
+<h4>Engineering Highlights</h4>
 
-`Java 21` `Spring Boot` `Spring Batch` `Angular 20` `PostgreSQL` `Flyway` `Docker`
+<ul>
+<li>Independent microservices</li>
+<li>Apache Kafka messaging</li>
+<li>Transactional outbox pattern</li>
+<li>Database per service</li>
+<li>Eventual consistency</li>
+<li>Asynchronous event processing</li>
+</ul>
 
-An enterprise-style healthcare data processing application designed to validate incoming records and support data quality review workflows.
+<a href="https://github.com/bidhyasagar7/event-driven-microservices">
+<img src="https://img.shields.io/badge/View_Repository-0969DA?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**Engineering features:**
+</td>
+</tr>
 
-- CSV ingestion and asynchronous batch processing.
-- Healthcare record validation.
-- Duplicate record detection.
-- Validation error classification.
-- Batch processing status tracking.
-- Record inspection and review workflows.
-- Role-based access control.
-- Database migration management and audit history.
+<tr>
+<td width="50%" valign="top">
 
-### 04. Insurance Policy Correspondence Platform
+<h3>03. Healthcare Data Validation Engine</h3>
 
-**[View Repository](https://github.com/bidhyasagar7/policy-correspondence-platform)**
+<img src="https://img.shields.io/badge/Architecture-Batch_Processing-0969DA?style=flat-square" />
+<img src="https://img.shields.io/badge/Domain-Healthcare-238636?style=flat-square" />
 
-`Java 21` `Spring Boot` `Angular 20` `Kafka` `PostgreSQL` `Keycloak` `PDFBox` `LocalStack S3`
+<p>Healthcare data ingestion and validation application for processing synthetic claim records.</p>
 
-An event-driven document processing platform demonstrating secure insurance correspondence management and asynchronous document generation.
+<img src="https://skillicons.dev/icons?i=java,spring,angular,postgres,docker" />
 
+<h4>Engineering Highlights</h4>
+
+<ul>
+<li>Spring Batch processing</li>
+<li>CSV file ingestion</li>
+<li>Record validation and duplicate detection</li>
+<li>Validation error reporting</li>
+<li>Role-based access control</li>
+<li>Audit history and database migrations</li>
+</ul>
+
+<a href="https://github.com/bidhyasagar7/healthcare-data-validation-engine">
+<img src="https://img.shields.io/badge/View_Repository-0969DA?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. Enterprise Employee Management System</h3>
+
+<img src="https://img.shields.io/badge/Architecture-Full_Stack-0969DA?style=flat-square" />
+<img src="https://img.shields.io/badge/Domain-Workforce_Management-238636?style=flat-square" />
+
+<p>Full-stack workforce management application demonstrating secure enterprise application development.</p>
+
+<img src="https://skillicons.dev/icons?i=java,spring,angular,mysql,docker" />
+
+<h4>Engineering Highlights</h4>
+
+<ul>
+<li>Employee and department management</li>
+<li>RESTful CRUD APIs</li>
+<li>JWT authentication and RBAC</li>
+<li>Search, filtering and pagination</li>
+<li>Dashboard and data validation</li>
+<li>Containerized deployment configuration</li>
+</ul>
+
+<a href="https://github.com/bidhyasagar7/enterprise-employee-management">
+<img src="https://img.shields.io/badge/View_Repository-0969DA?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
 **Engineering features:**
 
 - Correspondence creation and approval workflows.
