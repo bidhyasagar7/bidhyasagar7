@@ -18,37 +18,22 @@ My approach emphasizes maintainable architecture, secure application development
 
 ## Engineering Highlights
 
-## Engineering Highlights
-## Engineering Highlights
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/EXPERIENCE-5%2B%20YEARS-0969DA?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/PORTFOLIO-4%20PROJECTS-238636?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/API%20LATENCY-25%25%20REDUCTION-8250DF?style=for-the-badge" />
-
-</div>
-
-<table>
-<tr>
-<td align="center" width="33%">
-<h2>5+</h2>
-<strong>Years of Experience</strong>
-<br>Enterprise Software Engineering
-</td>
-<td align="center" width="33%">
-<h2>4</h2>
-<strong>Portfolio Projects</strong>
-<br>Full Stack & Microservices
-</td>
-<td align="center" width="33%">
-<h2>25%</h2>
-<strong>API Latency Reduction</strong>
-<br>800 ms to 600 ms
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h1>5+</h1>
+      <strong>Years of Experience</strong>
+    </td>
+    <td align="center" width="33%">
+      <h1>4</h1>
+      <strong>Enterprise Portfolio Projects</strong>
+    </td>
+    <td align="center" width="33%">
+      <h1>25%</h1>
+      <strong>API p95 Latency Reduction</strong>
+      <br>800 ms to 600 ms
+    </td>
+  </tr>
 </table>
 
 ---
