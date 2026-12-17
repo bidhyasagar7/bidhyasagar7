@@ -1,6 +1,6 @@
-# Bidhya Sagar Paudel
-
-**Senior Full Stack Java Developer | Java 21 | Spring Boot | Angular | Microservices | AWS**
+<p align="center">
+  <img src="./github-banner.png" alt="Bidhya Sagar Paudel - Senior Full Stack Java Developer" width="100%" />
+</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional%20Profile-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bidhyasagarpaudel/)
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github)](https://github.com/bidhyasagar7)
